@@ -1,36 +1,36 @@
 Título;Rendimento anual do título;Investimento mínimo;Preço unitário de investimento;Vencimento do Título
-Tesouro Prefixado;13.53%;R$ 9,92;R$ 992,47;01/01/2027
-Tesouro Prefixado;13.70%;R$ 8,73;R$ 873,25;01/01/2028
-Tesouro Prefixado;14.45%;R$ 5,07;R$ 507,33;01/01/2032
-Tesouro Prefixado;13.97%;R$ 7,66;R$ 765,88;01/01/2029
-Tesouro Prefixado;14.33%;R$ 5,83;R$ 583,10;01/01/2031
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.31%;R$ 46,93;R$ 4.692,88;15/08/2030
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.23%;R$ 43,99;R$ 4.399,17;15/08/2040
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.21%;R$ 42,59;R$ 4.258,95;15/08/2050
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.19%;R$ 42,63;R$ 4.263,16;15/05/2045
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.45%;R$ 44,04;R$ 4.404,00;15/05/2035
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.21%;R$ 41,84;R$ 4.184,29;15/08/2060
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.19%;R$ 41,58;R$ 4.157,62;15/05/2055
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.44%;R$ 45,80;R$ 4.580,40;15/08/2032
-Tesouro IPCA+ com Juros Semestrais;IPCA + 7.31%;R$ 43,82;R$ 4.382,37;15/05/2037
-Tesouro IPCA+;IPCA + 7.48%;R$ 31,85;R$ 3.185,06;15/08/2032
-Tesouro IPCA+;IPCA + 7.18%;R$ 9,36;R$ 936,24;15/08/2050
-Tesouro IPCA+;IPCA + 7.19%;R$ 40,52;R$ 4.051,59;15/05/2029
-Tesouro IPCA+;IPCA + 7.18%;R$ 18,64;R$ 1.863,70;15/08/2040
-Tesouro IPCA+;IPCA + 7.48%;R$ 26,17;R$ 2.617,20;15/05/2035
-Tesouro IPCA+;IPCA + 7.13%;R$ 13,56;R$ 1.355,94;15/05/2045
-Tesouro IGPM+ com Juros Semestrais;7.60%;R$ 82,26;R$ 8.226,17;01/01/2031
-Tesouro Prefixado com Juros Semestrais;13.84%;R$ 9,82;R$ 981,54;01/01/2029
-Tesouro Prefixado com Juros Semestrais;14.56%;R$ 8,43;R$ 843,25;01/01/2035
-Tesouro Prefixado com Juros Semestrais;13.60%;R$ 10,41;R$ 1.040,87;01/01/2027
-Tesouro Prefixado com Juros Semestrais;14.51%;R$ 8,76;R$ 875,98;01/01/2033
-Tesouro Prefixado com Juros Semestrais;14.32%;R$ 9,23;R$ 922,58;01/01/2031
-Tesouro Prefixado com Juros Semestrais;14.50%;R$ 8,22;R$ 821,57;01/01/2037
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.19%;R$ 3,75;R$ 374,54;15/12/2074
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.20%;R$ 1,87;R$ 187,02;15/12/2084
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.16%;R$ 10,61;R$ 1.060,57;15/12/2059
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.20%;R$ 14,87;R$ 1.486,86;15/12/2054
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.17%;R$ 7,50;R$ 750,43;15/12/2064
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.26%;R$ 20,88;R$ 2.087,96;15/12/2049
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.20%;R$ 2,64;R$ 264,21;15/12/2079
-Tesouro Renda+ Aposentadoria Extra;IPCA + 7.18%;R$ 5,30;R$ 530,41;15/12/2069
+Tesouro Prefixado;14.28%;R$ 5,84;R$ 584,43;01/01/2031
+Tesouro Prefixado;13.52%;R$ 9,93;R$ 992,97;01/01/2027
+Tesouro Prefixado;13.86%;R$ 7,68;R$ 767,79;01/01/2029
+Tesouro Prefixado;14.41%;R$ 5,08;R$ 508,49;01/01/2032
+Tesouro Prefixado;13.63%;R$ 8,74;R$ 874,26;01/01/2028
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.48%;R$ 45,74;R$ 4.574,14;15/08/2032
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.45%;R$ 44,06;R$ 4.405,76;15/05/2035
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.21%;R$ 42,56;R$ 4.256,17;15/05/2045
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.23%;R$ 42,51;R$ 4.251,14;15/08/2050
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.26%;R$ 43,90;R$ 4.389,74;15/08/2040
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.34%;R$ 46,90;R$ 4.690,45;15/08/2030
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.35%;R$ 43,72;R$ 4.371,53;15/05/2037
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.20%;R$ 41,54;R$ 4.154,23;15/05/2055
+Tesouro IPCA+ com Juros Semestrais;IPCA + 7.22%;R$ 41,81;R$ 4.180,74;15/08/2060
+Tesouro IPCA+;IPCA + 7.21%;R$ 18,57;R$ 1.857,34;15/08/2040
+Tesouro IPCA+;IPCA + 7.53%;R$ 31,78;R$ 3.177,98;15/08/2032
+Tesouro IPCA+;IPCA + 7.15%;R$ 13,52;R$ 1.351,84;15/05/2045
+Tesouro IPCA+;IPCA + 7.15%;R$ 40,57;R$ 4.056,79;15/05/2029
+Tesouro IPCA+;IPCA + 7.19%;R$ 9,35;R$ 934,55;15/08/2050
+Tesouro IPCA+;IPCA + 7.48%;R$ 26,18;R$ 2.618,24;15/05/2035
+Tesouro IGPM+ com Juros Semestrais;7.61%;R$ 82,38;R$ 8.237,52;01/01/2031
+Tesouro Prefixado com Juros Semestrais;13.74%;R$ 9,84;R$ 983,60;01/01/2029
+Tesouro Prefixado com Juros Semestrais;14.56%;R$ 8,44;R$ 843,70;01/01/2035
+Tesouro Prefixado com Juros Semestrais;14.26%;R$ 9,25;R$ 924,63;01/01/2031
+Tesouro Prefixado com Juros Semestrais;13.61%;R$ 10,41;R$ 1.041,40;01/01/2027
+Tesouro Prefixado com Juros Semestrais;14.53%;R$ 8,21;R$ 820,78;01/01/2037
+Tesouro Prefixado com Juros Semestrais;14.49%;R$ 8,77;R$ 877,11;01/01/2033
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.22%;R$ 14,83;R$ 1.483,09;15/12/2054
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.18%;R$ 3,76;R$ 375,93;15/12/2074
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.17%;R$ 10,59;R$ 1.058,93;15/12/2059
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.19%;R$ 1,88;R$ 187,89;15/12/2084
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.28%;R$ 20,85;R$ 2.084,60;15/12/2049
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.19%;R$ 2,65;R$ 265,32;15/12/2079
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.17%;R$ 7,51;R$ 750,72;15/12/2064
+Tesouro Renda+ Aposentadoria Extra;IPCA + 7.17%;R$ 5,32;R$ 532,13;15/12/2069
